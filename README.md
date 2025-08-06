@@ -204,4 +204,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For questions or issues:
 1. Check the [Next.js documentation](https://nextjs.org/docs)
 2. Review [Firebase Hosting documentation](https://firebase.google.com/docs/hosting)
-3. Open an issue in this repository 
+ 
